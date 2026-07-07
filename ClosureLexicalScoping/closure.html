@@ -1,0 +1,72 @@
+~<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>closure</title>
+</head>
+<body style="background-color: #313131 ; color:hotpink">
+    LEXICAL SCOPING :
+    Can share from parents but not shareble by brother
+    bade choto se nahi maang sakte
+<button id ="orange">Orange</button>
+<button id ="green">Green</button>
+</body>
+<script>
+    // function init(){
+    //     let name = "Mozilla";
+    //     function displayName(){
+    //         console.log(name);
+    //     }
+    //     displayName();
+    // }
+    // init();
+
+
+    // function outer(){
+    //     let name = "Mozilla";
+    //     console.log("OUTER",secret)
+    //     function inner(){
+    //         let secret = "my123"
+    //         console.log("inner",name);
+    //     }
+    //     function inner2(){
+    //         console.log("inner2",name);
+    //         console.log(secret);
+    //     }
+    //     inner();
+    //     inner2();
+    // }
+    // outer();
+    // console.log("too outer", name)
+
+</script>
+
+
+<script>
+    document.getElementById("orange").onclick = function(){
+        document.body.style.backgroundColor="orange"
+    }
+    document.getElementById("green").onclick = function(){
+        document.body.style.backgroundColor=`green`
+    }
+
+    //above thiing is redudant so lets make this 
+    function clickHandler(color){
+        // document.body.style.backgroundColor = `${color}` this won't work it 
+        // will fill color as soon you open
+        return function(){
+            document.body.style.backgroundColor = `${color}`
+        }
+    }
+    document.getElementById('orange').onclick = clickHandler("orange")
+    document.getElementById('green').onclick = clickHandler("green")
+</script>
+
+
+
+
+
+
+
+</html>

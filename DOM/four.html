@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM </title>
+</head>
+<body style="background-color: #212121; color: aqua;">
+    <ul class="language">
+        <li>JavaScript</li>
+    </ul>
+    
+</body>
+<script>
+    <!--Function to add list in unorderes list for many values like javascript-->
+    function addLanguage(langName){
+        const li = document.createElement('li')
+        li.innerHTML = `${langName}`
+        document.querySelector('.language').
+        appendChild(li)
+    }
+    addLanguage("Python")
+    addLanguage("TypeScript")
+    addLanguage("Java")
+
+    function addOptiLanguage(langName){
+        const li = document.createElement('li');
+        li.appendChild(document.createTextNode(langName))
+        document.querySelector('.language').appendChild(li)
+    }
+    addOptiLanguage('go  lang')
+
+
+    //edit
+    const secLang = document.querySelector("li:nth-child(2)")
+    //secLang.innerHTML = "Mojo"
+
+    
+    const newli = document.createElement('li')
+    newli.textContent ="Mojo"
+    secLang.replaceWith(newli)
+
+    //edit
+    const FirstLang= document.querySelector("li:nth-child(2)")
+    FirstLang.outerHTML = '<li>TypeScript</li>'
+
+    //remove
+    const lastLang = document.querySelector('li:last-child')
+    lastLang.remove()
+</script>
+
+
+</html>

@@ -1,0 +1,11 @@
+The promise obj represent the eventual completion (or failure)
+of an asynchronus operation and its resulting value.
+
+Three States:
+Pending
+Fullfilled
+Rejected
+
+promise creation, promise consumption
+
+promise1.then() //resolve connection you get callback 

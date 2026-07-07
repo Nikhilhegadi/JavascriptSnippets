@@ -1,0 +1,44 @@
+//objects are declared in two types 1. Literal 2. Constructors
+//Singleton : Not happening from Litetal, happens when constructors through made
+
+//Object.create 
+
+//object literals
+
+//symbol initi
+const mysym = Symbol("key1")
+
+
+
+const JsUser = {
+    name :"nik",
+    [mysym]: "mykey1", //symbol use key side square bracket
+    "age": 25,//when used double quotes in the key side console.log(JsUser["age"]) this is only way to access . wont work
+    location: "Bengaluru",
+    isLoggedIn :false,
+    lastLoginDays:["mon","tue"]
+}; //empty objects>
+console.log(JsUser.name)
+console.log(JsUser["age"])
+console.log(JsUser[mysym])
+
+//override value
+JsUser.location = "Banglore"
+
+
+//dont overwrite to objects
+//Object.freeze(JsUser)
+JsUser[mysym] = "kk"
+console.log(JsUser);
+
+JsUser.greeting = function(){
+    console.log("Hello Js User");
+}
+console.log(JsUser.greeting());
+
+JsUser.greeting2 = function(){
+    console.log(`Hello Js User, ${this.location}`);
+}
+console.log(JsUser.greeting2());
+
+

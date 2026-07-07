@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOC</title>
+</head>
+<body style="background-color: #212121; color:white">
+    <h1>CHAI aur js</h1>
+    <button id="start" >START</button>    
+    <button id="stop" >STOP</button>    
+</body>
+<script>
+    let intervalId;
+
+    function sayDate() {
+        console.log("Hitesh", Date.now());
+    }
+
+    document.querySelector("#start").addEventListener("click", function () {
+
+        if (!intervalId) {   // prevents multiple intervals
+            intervalId = setInterval(sayDate, 1000);
+            console.log("Started");
+        }
+
+    });
+
+    document.querySelector("#stop").addEventListener("click", function () {
+
+        clearInterval(intervalId);
+        intervalId = null;
+        console.log("Stopped");
+
+    });
+
+</script>
+</html>

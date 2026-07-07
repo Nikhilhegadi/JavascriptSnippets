@@ -1,0 +1,15 @@
+//Objects destructuring
+
+const course ={
+    courseName : "JsInHindi",
+    price : 999,
+    courseInstructor :"hitesh"
+}
+
+// course.courseInstructor
+const {courseInstructor: ci} = course 
+//destuructred from course called couserInstructor ci is alias with out ci just 
+//courseInstrctor is enough if u dont want 
+console.log(ci);
+
+

@@ -1,0 +1,24 @@
+Does javascript has classes...? Object actually 
+
+##OOP programming paradigm 
+
+#Object
+-collection of properties and methods
+-toLowerCase
+
+## why use OOP
+
+
+##parts of OOP
+Object literal
+
+-Constructor function
+-prototypes
+-classes
+-Instanced(new , this)
+
+#4 pillars
+A - fetch 
+E - 
+I
+P

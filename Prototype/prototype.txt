@@ -1,0 +1,12 @@
+To understand mechanism of the javascript working of prototype
+is gateway to this...
+
+Javascript does'nt hesistant to ask for values to get it 
+it goes to parent grandparent or more untill it gets value, untill it finishes with value or null.
+
+Arrow does'nt have "this" keyword because of the prototype
+
+Array -> object -> null
+           ^
+           |
+         String 
